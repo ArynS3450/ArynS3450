@@ -1,4 +1,4 @@
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Aryan 👋
 
 ![Status](https://img.shields.io/badge/STATUS-BUILDING-39FF14?style=for-the-badge&labelColor=000000)
 
