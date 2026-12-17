@@ -3,7 +3,7 @@
 ![Data](https://img.shields.io/badge/FOCUS-DATA_%26_ML-39FF14?style=for-the-badge&labelColor=000000)
 ![Location](https://img.shields.io/badge/BASED_IN-PUNE-39FF14?style=for-the-badge&labelColor=000000)
 
-I'm a student in Pune interested in data, machine learning and building useful tools.
+I'm a student at VIT Pune interested in data, machine learning and building useful tools.
 
 ## 🟢 Featured project
 **[Kidney Stone Classification](https://github.com/YOUR-USERNAME/Kidney-Stone-Classification-GradCAM)** (team project)
